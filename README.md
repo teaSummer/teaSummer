@@ -1,14 +1,14 @@
 <b>¶</b>&ensp;只是茫茫人海中的一颗星星罢了
 
-<img src="https://cards.jerryz.com.cn/api?img=5&bilibili=teaSummer&google=dxlls520@gmail.com&qq=3143279820&site=https://mcisee.top&github=teaSummer&gitee=teaSummer&twitter=teaSummerO&microsoft=realon%20drag&quote=Ciallo%EF%BD%9E%28%E2%88%A0%E3%83%BB%CF%89%7B%25lt%25%7D+%29%E2%8C%92%E2%9C%A8&bg=255%2C255%2C255%2C1&str=%20%E8%B7%A8%E5%B9%B4%E5%A4%9C%20" width="550">
+<img src="https://cards.jerryz.com.cn/api?img=5&bilibili=teaSummer&google=hi.teasu@gmail.com&site=https://mcisee.top&github=teaSummer&gitee=teaSummer&twitter=teaSummerX&microsoft=realon%20drag&quote=Ciallo%EF%BD%9E%28%E2%88%A0%E3%83%BB%CF%89%7B%25lt%25%7D+%29%E2%8C%92%E2%9C%A8&bg=255%2C255%2C255%2C1&str=%20%E8%B7%A8%E5%B9%B4%E5%A4%9C%20" width="550">
 
 <h2>💬 社交媒体</h2>
 
 | 社交          | 链接/ID                                                                 |     | 其他           | 链接/ID                                              |
 |-------------|-----------------------------------------------------------------------|-----|--------------|----------------------------------------------------|
-| 🐧 QQ       | [3143279820](https://qm.qq.com/q/sjGiM7p638&personal_qrcode_source=3) |     | 📺 BiliBili  | [teaSummer](https://space.bilibili.com/646850180)       |
-| X (Twitter) | [teaSummerO](https://x.com/teaSummerO)                                |     | Crowdin      | [teaSummer](https://crowdin.com/profile/teaSummer) |
-| Discord     | tea.summer                                                            |     | Minecraft JE | teaSummerTime                                      |
+| Email       | hi.teasu@gmail.com |     | 📺 BiliBili  | [teaSummer](https://space.bilibili.com/646850180)       |
+| X (Twitter) | [teaSummerX](https://x.com/teaSummerX)                                |     | Crowdin      | [teaSummer](https://crowdin.com/profile/teaSummer) |
+| Discord     | tea.summer                                                            |     | Minecraft JE | teaSummer_                                      |
 | 🎮 Xbox     | realonDrag                                                            |     | Minecraft BE | realonDrag                                         |
 
 <h2><i>♬ Listen to Dance ♫</i></h2>
